@@ -12,4 +12,4 @@
 
 Ferva o leite com o óleo e escalde o polvilho.
 Espere amornar, junte os ovos e o queijo e sove.
-Faça bolinhas e asse a 200 graus por 25 minutos.
+Faça bolinhas e asse a 200 graus por 30 minutos.
