@@ -4,4 +4,4 @@
 - 1 pitada de sal
 - Queijo coalho a gosto
 
-Espalhe a goma na frigideira quente e recheie quando firmar.
+Peneire a goma, espalhe na frigideira quente e recheie quando firmar.
