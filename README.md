@@ -2,4 +2,4 @@
 
 Uma coleção de receitas de família.
 
-Cada arquivo traz uma receita.
+Cada arquivo traz uma receita. As medidas usam xícara de 240 ml.
