@@ -2,7 +2,7 @@
 
 ## Ingredientes
 
-- 500 g de polvilho azedo
+- 400 g de polvilho azedo
 - 1 xícara de leite
 - meia xícara de óleo
 - 2 ovos
