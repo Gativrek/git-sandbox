@@ -1,0 +1,4 @@
+# Café coado
+
+- 2 colheres de sopa de pó
+- 300 ml de água quente, antes de ferver
