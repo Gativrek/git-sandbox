@@ -1,0 +1,16 @@
+# Bolo de cenoura
+
+## Ingredientes
+
+- 3 cenouras médias
+- 3 ovos
+- 1 xícara de óleo
+- 2 xícaras de açúcar
+- 2 xícaras de farinha de trigo
+- 1 colher de sopa de fermento
+
+## Preparo
+
+Bata no liquidificador as cenouras, os ovos e o óleo.
+Misture o açúcar, a farinha e o fermento.
+Asse em forno a 180 graus por 40 minutos.
