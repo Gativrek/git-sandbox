@@ -1,0 +1,8 @@
+# Anotações pessoais
+lista-de-compras.txt
+
+# Temporários
+*.tmp
+
+# Resultados gerados
+pdf/
