@@ -1,0 +1,23 @@
+name: Publica a versão
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  publica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: sh testes/confere.sh
+      - name: Empacota as receitas
+        run: git archive --format=zip --output=receitas.zip HEAD
+      - name: Cria a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          gh release create "$GITHUB_REF_NAME" receitas.zip
+          --title "Receitas $GITHUB_REF_NAME" --generate-notes
