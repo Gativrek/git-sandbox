@@ -13,7 +13,7 @@
 
 Bata no liquidificador as cenouras, os ovos e o óleo.
 Misture o açúcar, a farinha e o fermento.
-Asse em forno a 180 graus por 40 minutos.
+Asse em forno a 180 graus por 50 minutos.
 
 ## Cobertura
 
