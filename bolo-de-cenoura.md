@@ -14,3 +14,7 @@
 Bata no liquidificador as cenouras, os ovos e o óleo.
 Misture o açúcar, a farinha e o fermento.
 Asse em forno a 180 graus por 40 minutos.
+
+## Cobertura
+
+Derreta chocolate com um pouco de leite e espalhe por cima.
