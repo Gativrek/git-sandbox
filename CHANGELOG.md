@@ -1,5 +1,12 @@
 # Mudanças
 
+## 1.2.0
+
+### Novidades
+
+- Mousse, canjica, misto-quente, coxinha e rabanada
+- Conferência automática das receitas
+
 ## 1.1.0
 
 ### Novidades
