@@ -1,0 +1,6 @@
+#!/bin/sh
+# Barra marcas de conflito e senhas nas linhas novas.
+if git diff --cached | grep -qiE '^\+(<<<<<<<|>>>>>>>|.*senha *=)'; then
+  echo "Commit barrado: ha uma marca de conflito ou uma senha."
+  exit 1
+fi

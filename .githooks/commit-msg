@@ -1,0 +1,10 @@
+#!/bin/sh
+# Confere a primeira linha da mensagem.
+titulo=$(head -n 1 "$1")
+if [ "${#titulo}" -gt 72 ]; then
+  echo "Mensagem recusada: a primeira linha passa de 72 caracteres."
+  exit 1
+fi
+case "$titulo" in
+  wip*|ajustes*) echo "Mensagem recusada: diga o que mudou."; exit 1 ;;
+esac
