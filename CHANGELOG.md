@@ -1,5 +1,11 @@
 # Mudanças
 
+## 1.1.0
+
+### Novidades
+
+- Farofa
+
 ## 1.0.0
 
 ### Novidades
