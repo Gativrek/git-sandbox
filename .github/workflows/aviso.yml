@@ -1,0 +1,19 @@
+name: Avisa a família
+
+on: push
+
+permissions: {}
+
+jobs:
+  avisa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Usa a chave
+        env:
+          CHAVE: ${{ secrets.CHAVE_DO_AVISO }}
+        run: |
+          if [ -z "$CHAVE" ]; then
+            echo "O segredo nao foi cadastrado."
+            exit 1
+          fi
+          echo "Aviso enviado com a chave $CHAVE"

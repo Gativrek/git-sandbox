@@ -1,0 +1,17 @@
+name: Confere em três sistemas
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  confere:
+    strategy:
+      matrix:
+        sistema: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.sistema }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: sh testes/confere.sh
+        shell: bash

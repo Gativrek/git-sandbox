@@ -1,0 +1,27 @@
+name: Monta as páginas
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  monta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Converte cada receita
+        run: |
+          mkdir paginas
+          for f in *.md; do
+            python -m markdown "$f" > "paginas/${f%.md}.html"
+          done
+      - uses: actions/upload-artifact@v7
+        with:
+          name: paginas
+          path: paginas
