@@ -5,7 +5,7 @@
 - 3 cenouras médias
 - 3 ovos
 - 1 xícara de óleo
-- 2 xícaras de açúcar mascavo
+- 1 xícara e meia de açúcar mascavo
 - 2 xícaras de farinha de trigo
 - 1 colher de sopa de fermento
 
